@@ -1,0 +1,8 @@
+{
+  "name": "M-Wifi Hotspot Billing System",
+  "description": "A high-performance Mikrotik and M-Pesa integrated hotspot management system for the Kenyan market, featuring STK Push automation and router authorization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
